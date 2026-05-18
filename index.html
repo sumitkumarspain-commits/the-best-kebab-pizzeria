@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Best Kebab & Pizzeria | Fuenlabrada</title>
+    <meta
+      name="description"
+      content="Carta completa de The Best Kebab & Pizzeria en Fuenlabrada: kebab, durum, menus, raciones, pizzas, pollo frito, postres y bebidas."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="hero" id="inicio">
+      <nav class="topbar" aria-label="Principal">
+        <a class="brand" href="#inicio">
+          <span class="brand-mark">TB</span>
+          <span>The Best Kebab & Pizzeria</span>
+        </a>
+        <div class="nav-links">
+          <a href="#menu">Carta</a>
+          <a href="#combos">Menus</a>
+          <a href="#original">Carta original</a>
+          <a href="#contacto">Contacto</a>
+        </div>
+      </nav>
+
+      <section class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Halal · Kebab · Pizza · Fuenlabrada</p>
+          <h1>The Best Kebab & Pizzeria</h1>
+          <p class="lead">
+            Toda la carta en una web rapida, moderna y lista para GitHub Pages.
+            Kebab, durum, pizzas, raciones, menus, pollo frito y mas.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#menu">Ver carta</a>
+            <a class="button ghost" href="tel:+34680684101">Llamar 680 68 41 01</a>
+          </div>
+          <div class="info-strip">
+            <span>C. Islas Britanicas, 2</span>
+            <span>28942 Fuenlabrada, Madrid</span>
+            <span>914 202 462</span>
+          </div>
+        </div>
+        <div class="hero-card" aria-label="Platos destacados">
+          <img src="assets/menu-combos.jpeg" alt="Menus destacados de The Best Kebab & Pizzeria" />
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section class="section menu-tools" id="menu">
+        <div>
+          <p class="eyebrow">Carta completa</p>
+          <h2>Busca por plato, categoria o ingrediente</h2>
+        </div>
+        <label class="search-wrap">
+          <span>Buscar</span>
+          <input id="searchInput" type="search" placeholder="Ej: durum, pizza, falafel..." />
+        </label>
+      </section>
+
+      <section class="category-tabs" aria-label="Categorias del menu">
+        <button class="tab active" data-filter="all">Todo</button>
+        <button class="tab" data-filter="Kebab">Kebab</button>
+        <button class="tab" data-filter="Durum">Durum</button>
+        <button class="tab" data-filter="Menus">Menus</button>
+        <button class="tab" data-filter="Pizzas">Pizzas</button>
+        <button class="tab" data-filter="Raciones">Raciones</button>
+        <button class="tab" data-filter="Pollo frito">Pollo</button>
+        <button class="tab" data-filter="Platos">Platos</button>
+        <button class="tab" data-filter="Postres">Postres</button>
+        <button class="tab" data-filter="Bebidas">Bebidas</button>
+      </section>
+
+      <section class="menu-layout" id="menuGrid" aria-live="polite"></section>
+
+      <section class="section" id="combos">
+        <div class="section-heading">
+          <p class="eyebrow">Los combos</p>
+          <h2>Menus con patatas y bebida</h2>
+        </div>
+        <div class="combo-wall" id="comboWall"></div>
+      </section>
+
+      <section class="section originals" id="original">
+        <div class="section-heading">
+          <p class="eyebrow">Fotos originales</p>
+          <h2>La carta tal como aparece en el local</h2>
+        </div>
+        <div class="photo-grid">
+          <a href="assets/menu-full.jpeg" target="_blank" rel="noreferrer">
+            <img src="assets/menu-full.jpeg" alt="Carta original completa" />
+          </a>
+          <a href="assets/menu-list.jpeg" target="_blank" rel="noreferrer">
+            <img src="assets/menu-list.jpeg" alt="Lista de kebab, durum, pizzas y bebidas" />
+          </a>
+          <a href="assets/menu-combos.jpeg" target="_blank" rel="noreferrer">
+            <img src="assets/menu-combos.jpeg" alt="Menus, raciones y pollo frito" />
+          </a>
+          <a href="assets/menu-cover.jpeg" target="_blank" rel="noreferrer">
+            <img src="assets/menu-cover.jpeg" alt="Portada de la carta" />
+          </a>
+        </div>
+      </section>
+
+      <section class="contact" id="contacto">
+        <div>
+          <p class="eyebrow">Pedidos</p>
+          <h2>Haz tu pedido por telefono</h2>
+          <p>C. Islas Britanicas, 2 - 28942 Fuenlabrada, Madrid</p>
+        </div>
+        <div class="contact-actions">
+          <a class="button primary" href="tel:+34680684101">680 68 41 01</a>
+          <a class="button ghost" href="tel:+34914202462">914 202 462</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>The Best Kebab & Pizzeria · Carta digital</p>
+      <p>Extras: Carne +1€, Pollo +1€, Queso +1€, Tarrina salsa roja, blanca o picante +0.50€</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

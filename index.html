@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Best Kebab & Pizzeria | Fuenlabrada</title>
+    <meta
+      name="description"
+      content="The Best Kebab & Pizzeria in Fuenlabrada, Madrid. Kebab, durum, pizza, fried chicken, raciones, menus, desserts and drinks."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <a class="brand" href="#top" aria-label="The Best Kebab & Pizzeria home">
+        <span class="brand-mark">TB</span>
+        <span>
+          <strong>The Best</strong>
+          <small>Kebab & Pizzeria</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#signature">Signature</a>
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Carta</a>
+        <a href="#visit">Visit</a>
+      </nav>
+
+      <a class="header-cta" href="tel:+34680684101">Call Now</a>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-media" aria-hidden="true">
+          <img src="assets/menu-specials.jpeg" alt="" />
+        </div>
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Halal • Fresh • Madrid</p>
+          <h1 id="hero-title">The Best Kebab & Pizzeria</h1>
+          <p class="hero-copy">
+            A polished home for generous kebab plates, crisp durum wraps, Turkish pizza,
+            fried chicken, family pizzas and late-night favourites in Fuenlabrada.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#menu">Explore Menu</a>
+            <a class="button ghost" href="tel:+34914202462">914 202 462</a>
+          </div>
+        </div>
+        <aside class="hero-card" aria-label="Restaurant details">
+          <span>Open for pickup and delivery</span>
+          <strong>C. Islas Britanicas, 2</strong>
+          <small>28942 Fuenlabrada, Madrid</small>
+        </aside>
+      </section>
+
+      <section class="intro-section" aria-label="Restaurant highlights">
+        <div class="intro-stat">
+          <strong>60+</strong>
+          <span>Menu choices</span>
+        </div>
+        <div class="intro-stat">
+          <strong>Halal</strong>
+          <span>Kitchen selection</span>
+        </div>
+        <div class="intro-stat">
+          <strong>2</strong>
+          <span>Phone lines</span>
+        </div>
+      </section>
+
+      <section class="section signature" id="signature">
+        <div class="section-heading">
+          <p class="eyebrow">Guest favourites</p>
+          <h2>Signature menus made for sharing</h2>
+          <p>
+            The original menu card is rustic and full of energy, so the website keeps that warmth
+            but presents it with a more premium, modern finish.
+          </p>
+        </div>
+
+        <div class="signature-grid">
+          <article class="feature-dish">
+            <img src="assets/menu-cover.jpeg" alt="The Best Kebab and Pizzeria menu cover" />
+            <div>
+              <span>House classic</span>
+              <h3>Kebab, pizza and grilled comfort plates</h3>
+              <p>Fast, filling and made for groups, families and casual dining.</p>
+            </div>
+          </article>
+
+          <div class="dish-list">
+            <article>
+              <span>51</span>
+              <div>
+                <h3>Menu Durum</h3>
+                <p>Durum with potatoes and drink.</p>
+              </div>
+              <strong>9.50€</strong>
+            </article>
+            <article>
+              <span>56</span>
+              <div>
+                <h3>Plato Especial</h3>
+                <p>Complete plate with drink.</p>
+              </div>
+              <strong>10.50€</strong>
+            </article>
+            <article>
+              <span>61</span>
+              <div>
+                <h3>Plato de la Casa</h3>
+                <p>House plate for two people.</p>
+              </div>
+              <strong>18.00€</strong>
+            </article>
+            <article>
+              <span>63</span>
+              <div>
+                <h3>Menu Nachos con Carne</h3>
+                <p>Loaded nachos with drink.</p>
+              </div>
+              <strong>10.50€</strong>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section menu-section" id="menu">
+        <div class="section-heading compact">
+          <p class="eyebrow">Carta</p>
+          <h2>Menu highlights</h2>
+        </div>
+
+        <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+          <button class="tab active" type="button" data-filter="all">All</button>
+          <button class="tab" type="button" data-filter="kebab">Kebab</button>
+          <button class="tab" type="button" data-filter="pizza">Pizza</button>
+          <button class="tab" type="button" data-filter="menus">Menus</button>
+          <button class="tab" type="button" data-filter="sides">Sides</button>
+        </div>
+
+        <div class="menu-grid">
+          <article class="menu-item" data-category="kebab">
+            <div>
+              <p>Kebab</p>
+              <h3>Kebab Normal</h3>
+              <span>Pan de pita, ternera o pollo, ensalada y salsas</span>
+            </div>
+            <strong>5.00€</strong>
+          </article>
+          <article class="menu-item" data-category="kebab">
+            <div>
+              <p>Durum</p>
+              <h3>Durum Gratinado</h3>
+              <span>Pan enrollado, ternera o pollo, ensalada y salsas</span>
+            </div>
+            <strong>7.00€</strong>
+          </article>
+          <article class="menu-item" data-category="pizza">
+            <div>
+              <p>Pizza Turca</p>
+              <h3>Lahmacun Vegetal</h3>
+              <span>Pizza enrollada, tomate, pimiento, especias y ensalada</span>
+            </div>
+            <strong>6.50€</strong>
+          </article>
+          <article class="menu-item" data-category="pizza">
+            <div>
+              <p>Pizzas</p>
+              <h3>Pizza Kebab</h3>
+              <span>Carne kebab y salsas</span>
+            </div>
+            <strong>10.95€</strong>
+          </article>
+          <article class="menu-item" data-category="menus">
+            <div>
+              <p>Menus</p>
+              <h3>Menu Plato</h3>
+              <span>Plate with drink</span>
+            </div>
+            <strong>10.00€</strong>
+          </article>
+          <article class="menu-item" data-category="menus">
+            <div>
+              <p>Menus</p>
+              <h3>Hamburguesa</h3>
+              <span>With potatoes and drink</span>
+            </div>
+            <strong>8.50€</strong>
+          </article>
+          <article class="menu-item" data-category="sides">
+            <div>
+              <p>Raciones</p>
+              <h3>Patatas Deluxe</h3>
+              <span>Golden potatoes with sauce</span>
+            </div>
+            <strong>5.00€</strong>
+          </article>
+          <article class="menu-item" data-category="sides">
+            <div>
+              <p>Postres</p>
+              <h3>Baklava</h3>
+              <span>1 unit</span>
+            </div>
+            <strong>1.50€</strong>
+          </article>
+        </div>
+      </section>
+
+      <section class="menu-banner" aria-label="Special offer">
+        <div>
+          <p class="eyebrow">Extras</p>
+          <h2>Customize your order</h2>
+        </div>
+        <p>Carne +1€, Pollo +1€, Queso +1€, salsa roja, blanca o picante +0.50€</p>
+      </section>
+
+      <section class="section gallery" id="gallery">
+        <div class="section-heading">
+          <p class="eyebrow">Original card</p>
+          <h2>Full menu images</h2>
+          <p>Customers can zoom into the real menu cards and confirm every item before calling.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <a href="assets/menu-list.jpeg" target="_blank" rel="noreferrer">
+            <img src="assets/menu-list.jpeg" alt="Full menu list with kebab, durum, pizzas and drinks" />
+          </a>
+          <a href="assets/menu-specials.jpeg" target="_blank" rel="noreferrer">
+            <img src="assets/menu-specials.jpeg" alt="Menu specials, raciones and fried chicken" />
+          </a>
+          <a href="assets/menu-full.jpeg" target="_blank" rel="noreferrer">
+            <img src="assets/menu-full.jpeg" alt="Wide menu card with menu sections" />
+          </a>
+        </div>
+      </section>
+
+      <section class="visit" id="visit">
+        <div class="visit-content">
+          <p class="eyebrow">Visit us</p>
+          <h2>C. Islas Britanicas, 2, 28942 Fuenlabrada, Madrid</h2>
+          <p>Call ahead for pickup, family orders, menu deals and fresh pizza from the house.</p>
+          <div class="contact-row">
+            <a class="button primary" href="tel:+34680684101">680 68 41 01</a>
+            <a class="button ghost dark" href="tel:+34914202462">914 202 462</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>The Best Kebab & Pizzeria</p>
+      <a href="#top">Back to top</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
